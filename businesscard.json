@@ -1,0 +1,36 @@
+{
+   "_declaration": {
+      "_attributes": {
+         "version": "1.0"
+      }
+   },
+   "BusinessCard": {
+      "Name": {
+         "_text": "Joe Marini"
+      },
+      "phone": [
+         {
+            "_attributes": {
+               "type": "mobile",
+               "primary": "primary"
+            },
+            "_text": "(415) 555-4567"
+         },
+         {
+            "_attributes": {
+               "type": "work"
+            },
+            "_text": "(800) 555-9876"
+         },
+         {
+            "_attributes": {
+               "type": "home"
+            },
+            "_text": "(510) 555-1234"
+         }
+      ],
+      "email": {
+         "_text": "joe@joe.com"
+      }
+   }
+}
